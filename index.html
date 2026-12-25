@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Our Little Story</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Gochi+Hand&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky"></canvas>
+<button id="mute">♪ Music off</button>
+<main>
+<section id="s0">
+ <h1>You have a special letter waiting for you…</h1>
+ <button id="env" aria-label="Open the letter"><i id="note"></i><i id="pocket"></i><i id="flap"></i><span id="to"></span></button>
+ <p id="tap">Tap the envelope</p>
+ <div id="letterBox" hidden><div class="paper hand" id="letter"></div><button id="begin">Let’s begin our story →</button></div>
+</section>
+<section id="s1">
+ <h2>Every love story is special, but ours is my favorite.</h2>
+ <div class="glass" id="names"><label>Your name<input id="me" maxlength="24" autocomplete="off"></label><label>Your boyfriend’s name<input id="him" maxlength="24" autocomplete="off"></label><button id="saveNames">Save our names</button></div>
+ <div class="glass" id="three" hidden><h2 id="q"></h2><input class="a" maxlength="120" placeholder="His…" aria-label="First thing"><input class="a" maxlength="120" placeholder="The way he…" aria-label="Second thing"><input class="a" maxlength="120" placeholder="How he makes me…" aria-label="Third thing"><button id="saveThree">Keep these forever</button></div>
+ <div id="loved" hidden><h2 id="lovedTitle"></h2><div class="cards" id="cards"></div><button id="toDate">Go on our little date</button></div>
+ <p id="warn" role="alert"></p>
+</section>
+<section id="s2">
+ <h2 id="gTitle">Our little date</h2>
+ <p id="goal" aria-live="polite"></p>
+ <canvas class="px" id="game" width="160" height="120" aria-label="Pixel game"></canvas>
+ <div id="pad"><span></span><button data-k="up">▲</button><span></span><button data-k="left">◀</button><button data-k="down">▼</button><button data-k="right">▶</button></div>
+ <div id="cafe" hidden><button id="hold">Hold hands</button><div id="after" hidden><p class="glass hand">One day, this won’t be a game anymore. We’ll actually sit together, drink coffee, hold hands, and forget that distance ever existed.</p><button id="toGift">Wait, what is it?</button></div></div>
+</section>
+<section id="s3">
+ <div class="glass hand" id="says"></div>
+ <button id="gift" aria-label="Open your gift"><span class="box"></span></button>
+ <div id="bloom" hidden><canvas id="rose" width="320" height="340" style="width:min(300px,100%)" role="img" aria-label="A blooming red rose"></canvas><div class="paper hand" id="msg" hidden></div><button id="toEnd" hidden>Until we meet again</button></div>
+</section>
+<section id="s4">
+ <canvas class="px" id="end" width="160" height="130" aria-label="The two of you under the moon with your rose"></canvas>
+ <h2>Different places, same sky, one heart.</h2>
+ <p class="hand">Until the day I finally get to hold your hand for real…
+I’ll be here, loving you from wherever I am.</p>
+ <h2 id="sign"></h2>
+ <p><strong>This is not the end of our story. It’s just the beginning. ❤️</strong></p>
+ <button id="replay">Replay Our Little Story ↻</button>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
